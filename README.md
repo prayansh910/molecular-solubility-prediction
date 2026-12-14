@@ -1,6 +1,6 @@
 # Molecular Solubility Prediction using Machine Learning
 
-[![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/prayansh910/molecular-solubility-prediction/blob/main/molecular_solubility_prediction.ipynb)
+
 
 ## Overview
 
@@ -19,19 +19,19 @@ The objective is to understand the complete ML workflow, from loading and prepar
 
 **Dataset:** Delaney Solubility Dataset
 
-**Source:** [Data Professor - GitHub](https://github.com/dataprofessor/data)
+**Source:** [delaney_solubility_with_descriptors - Data Professor - GitHub](https://github.com/dataprofessor/data/blob/master/delaney_solubility_with_descriptors.csv)
 
 The dataset contains 1,144 molecular records and five columns.
 
 ### Features Used
 
-| Feature | Description |
-|---|---|
-| MolLogP | Molecular partition coefficient |
-| MolWt | Molecular weight |
-| NumRotatableBonds | Number of rotatable bonds |
-| AromaticProportion | Proportion of aromatic atoms |
-| logS | Experimental solubility (Target Variable) |
+| Feature            | Description                               |
+| ------------------ | ----------------------------------------- |
+| MolLogP            | Molecular partition coefficient           |
+| MolWt              | Molecular weight                          |
+| NumRotatableBonds  | Number of rotatable bonds                 |
+| AromaticProportion | Proportion of aromatic atoms              |
+| logS               | Experimental solubility (Target Variable) |
 
 The dataset is loaded directly from its GitHub source using Pandas.
 
@@ -73,12 +73,12 @@ Both models are evaluated using two performance metrics:
 
 ### Model Performance Comparison
 
-| Metric | Linear Regression | Random Forest |
-|---|---:|---:|
-| Training MSE | 1.013989 | 1.050251 |
-| Testing MSE | 0.999084 | 1.046995 |
-| Training R² | 0.769513 | 0.761270 |
-| Testing R² | 0.770565 | 0.759562 |
+| Metric       | Linear Regression | Random Forest |
+| ------------ | ----------------: | ------------: |
+| Training MSE |          1.013989 |      1.050251 |
+| Testing MSE  |          0.999084 |      1.046995 |
+| Training R²  |          0.769513 |      0.761270 |
+| Testing R²   |          0.770565 |      0.759562 |
 
 ### Observations
 
